@@ -1,5 +1,5 @@
 # Ex.05 Complex Problem: Restaurant Website
-## Date:3/12/26
+## Date:5/11/26
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
@@ -28,6 +28,7 @@ Validate the HTML code.
 Publish the website in Localhost.
 
 ## PROGRAM:
+```
 
 <!DOCTYPE html>
 <html lang="en">
@@ -248,7 +249,7 @@ footer {
     padding: 22px;
 }
 
-
+```
 
 ## OUTPUT:
 <img width="910" height="1287" alt="image" src="https://github.com/user-attachments/assets/1626d4ef-ca67-4136-91f1-1b0340de26c6" />
